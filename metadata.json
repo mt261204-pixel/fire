@@ -1,0 +1,6 @@
+{
+  "name": "School Safety Lab",
+  "description": "학교 화재 유독가스(CO·SO₂) 감지 및 처리 과학 시뮬레이터: 전기화학 센서 모델, 네트워크 확산 시뮬레이션, 기체별 처리 모델, Gemini 데이터 분석 통합 실험실",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
